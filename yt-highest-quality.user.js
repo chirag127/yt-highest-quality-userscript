@@ -8,9 +8,9 @@
 // @match        https://www.youtube.com/*
 // @icon         https://www.youtube.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/yt-highest-quality-userscript
-// @supportURL   https://github.com/chirag127/yt-highest-quality-userscript/issues
-// @downloadURL  https://github.com/chirag127/yt-highest-quality-userscript/raw/main/yt-highest-quality.user.js
-// @updateURL    https://github.com/chirag127/yt-highest-quality-userscript/raw/main/yt-highest-quality.user.js
+// @supportURL  https://github.com/chirag127/yt-highest-quality-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/yt-highest-quality-userscript/main/yt-highest-quality.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/yt-highest-quality-userscript/main/yt-highest-quality.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle

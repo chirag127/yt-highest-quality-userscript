@@ -1,10 +1,12 @@
+> Maintained in [chirag127/yt-highest-quality-userscript](https://github.com/chirag127/yt-highest-quality-userscript). [Install](https://raw.githubusercontent.com/chirag127/yt-highest-quality-userscript/main/yt-highest-quality.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # ⤒ YouTube Highest Quality
 
 Always play YouTube at the highest quality the video and your connection actually allow — no menu clicking, and it stays set for every following video.
 
 ## Install
 First read the shared **[userscript install guide](https://github.com/chirag127/userscript-install-guide)** (how to set up ScriptCat/Tampermonkey). Then click:
-**[Install yt-highest-quality.user.js](https://github.com/chirag127/yt-highest-quality-userscript/raw/main/yt-highest-quality.user.js)**
+**[Install yt-highest-quality.user.js](https://raw.githubusercontent.com/chirag127/yt-highest-quality-userscript/main/yt-highest-quality.user.js)**
 
 ## Use
 It works on its own. Navigate to any video and it pins playback to the best available resolution.
@@ -28,17 +30,3 @@ Recent YouTube builds expose no public setter for the preference, so the setting
 
 ## License
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/yt-highest-quality-userscript.md`](../../../../../docs/okf/scripts/yt-highest-quality-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.
