@@ -2,6 +2,8 @@
 type: Reference
 description: Commands and checks for yt-highest-quality, with healthy output.
 tags: [userscript, commands, testing]
+sources: [yt-highest-quality.user.js, AGENTS.md]
+verified: 2026-12-07
 generated: {by: claude-code, at: 2026-12-07}
 ---
 

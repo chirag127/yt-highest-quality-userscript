@@ -2,6 +2,8 @@
 type: Architecture
 description: Structure and runtime flow of yt-highest-quality.user.js.
 tags: [userscript, youtube, architecture]
+sources: [yt-highest-quality.user.js, AGENTS.md]
+verified: 2026-12-07
 generated: {by: claude-code, at: 2026-12-07}
 ---
 
@@ -18,4 +20,4 @@ One IIFE in `yt-highest-quality.user.js`. It runs at `document-idle` on `https:/
 - **Discovery**: a `MutationObserver` on `childList` + `subtree` calls `scan()`, which is batched with `requestAnimationFrame`.
 - **Persistent preference**: `setPersistentHighest()` drives the settings menu (`.ytp-settings-button`, then `Quality`, then the top `NNNp` entry). It returns a status string such as `already`, `set:1080p`, `timeout` or `no-settings-button`.
 - **Button**: `mountButton()` adds a button to `.ytp-right-controls`. A click pins the video and sets the preference, then shows the result in the tooltip.
-- **Re-mount**: a second observer and the `yt-navigate-finish` event re-run `scan()` and `mountButton()`.
+- **Re-mount**: a second observer (`uiObserver`) calls `mountButton()` when `.ytp-right-controls` exists and the button is missing. The `yt-navigate-finish` listener re-runs both `scan()` and `mountButton()`.

@@ -11,12 +11,12 @@ First read the shared **[userscript install guide](https://github.com/chirag127/
 ## Use
 It works on its own. Navigate to any video and it pins playback to the best available resolution.
 
-A small **⤒** button appears in the player's control bar. Click it once to also set the **account-wide preference**, so newly started videos begin at max quality without the script having to intervene each time. Hover it afterwards to see what it did (`already`, `set:1080p`, …).
+On watch pages, a small **⤒** button appears in the player's control bar (`.ytp-right-controls`); pages without a control bar get no button. Click it once to also set the **account-wide preference**, so newly started videos begin at max quality without the script having to intervene each time. Hover it afterwards to see what it did (`already`, `set:1080p`, …).
 
-## What it does not do
-- It never forces a resolution your connection cannot sustain. The target is always the **highest the current video offers**, taken from the player's own available-quality list.
-- It does not fight a deliberate choice: if you manually pick a lower quality, the script waits briefly and re-pins only when YouTube itself has dropped the level.
-- `Auto` is respected. Auto already picks the best your bandwidth carries; overriding it would buffer-lock a slow connection.
+## Limits
+- It does not check bandwidth. `setPlaybackQualityRange(best, best)` pins the **highest resolution the current video offers**, taken from the player's own available-quality list. A slow connection may buffer.
+- It cannot tell a manual downgrade from an adaptive drop. When the level falls below best, it waits 400 ms and re-pins. A manual lower-quality choice is therefore overridden.
+- `Auto` mode is not respected for the current video: the range pin runs on attach and when playback starts, whatever mode is selected. Clicking the button also replaces an `auto` account preference with the top `NNNp` entry.
 
 ## Why not just `setPlaybackQuality()`?
 Because it does not work. `setPlaybackQuality()` is current-video scoped and the adaptive algorithm usually wins anyway. This script uses the two mechanisms that do work:
