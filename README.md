@@ -28,5 +28,21 @@ Because it does not work. `setPlaybackQuality()` is current-video scoped and the
 
 Recent YouTube builds expose no public setter for the preference, so the settings menu is driven the way a user would. If any expected element is missing the attempt is abandoned rather than guessing.
 
+## Run and test
+There is no build and there are no dependencies. The product is the single file `yt-highest-quality.user.js`.
+
+- Syntax check: `node --check yt-highest-quality.user.js` (prints nothing and exits 0 when healthy).
+- Manual test: install the script, open a video, and confirm the button appears. Confirm playback sits at the highest level `getAvailableQualityLevels()` reports. Click the button and confirm `getUserPlaybackQualityPreference()` changes.
+- Logs go to `console.debug` with the prefix `[yt-hq]`.
+
+## Configuration
+There are no settings. Behavior is fixed in code (`QUALITY_RANK`, a 400 ms re-pin grace period, menu polling of 20 tries at 60 ms).
+
+## Project layout
+- `yt-highest-quality.user.js` - the userscript (metadata block and code).
+- `AGENTS.md` - agent rules for this repo.
+- `okf/` - knowledge bundle (`okf/index.md`).
+- `LICENSE` - MIT.
+
 ## License
 [MIT](LICENSE) © 2026 chirag127
